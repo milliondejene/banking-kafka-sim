@@ -1,0 +1,21 @@
+{
+  "name": "banking-kafka-sim",
+  "version": "1.0.0",
+  "description": "Banking Kafka Simulator",
+  "main": "src/api/server.js",
+  "scripts": {
+    "start": "node src/api/server.js",
+    "consumer:notify": "node src/consumers/notificationConsumer.js",
+    "consumer:sms": "node src/consumers/smsConsumer.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "kafkajs": "^2.2.4",
+    "nodemailer": "^6.9.7"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
